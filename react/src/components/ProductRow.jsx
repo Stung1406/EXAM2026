@@ -1,15 +1,22 @@
-function ProductRow({key,product,index}) {
+function ProductRow({key,product,count}) {
   // sua item thanh row
-    return (
+
+  return (
     <tr>
-        <td>{product.id}</td>
+        <td>{count}</td>
         <td>{product.name}</td>
         <td>{product.type}</td>
-        <td className="bg-">{product.cost}</td>
+        <td className="text-nowrap">{product.cost}</td>
         <td>
-            <span className= {product.state==="Còn hàng" ? "badge bg-success" : "badge bg-success"}>
+            <span className= {product.state==="Còn hàng" ? "badge bg-success p-2" : "badge bg-danger p-2"}>
               {product.state}
             </span>
+        </td>
+        <td>
+          <div className="d-flex gap-2">
+            <button className="btn btn-primary">Sửa</button>
+            <button className="btn btn-danger">Xóa</button>
+          </div>
         </td>
     </tr>
   )

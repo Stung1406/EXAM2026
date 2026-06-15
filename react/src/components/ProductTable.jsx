@@ -1,15 +1,17 @@
 import ProductRow from "./ProductRow.jsx"
 
 function ProductTable({products}) {
+  let count = 1;  
   return (
-    <table className="table table-striped align-middle">
+    <table className="table table-striped align-middle table-sm">
         <thead>
-            <tr>
+            <tr className="text-nowrap">
                 <th>STT</th>
                 <th>Tên sản phẩm</th>
                 <th>Danh mục</th>
                 <th>Giá</th>
                 <th>Trạng thái</th>
+                <th>Hành động</th>
             </tr>
         </thead>
         <tbody>
@@ -18,7 +20,7 @@ function ProductTable({products}) {
                   <ProductRow
                     key={product.id}
                     product={product}
-                    index={index}
+                    count={index + 1}
                     />
                 ))
               }

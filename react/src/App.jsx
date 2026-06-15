@@ -8,6 +8,11 @@ function App() {
 
   const [products,setProducts] = useState(data.Product)
   
+  const handleAdd = (newProduct) => {
+    setProducts(...products,newProduct);
+  }
+
+
   return (
     <>
           <header className="container bg-primary text-white p-3">
@@ -17,18 +22,18 @@ function App() {
           <main className="container bg-light text-dark p-3">
               <div className="row">
                   <div className="col-5">
-                      <div className="card">
+                      <div className="card h-100">
                           <div className="card-header">
                               <h2>Thêm sản phẩm mới</h2>
                               <p>Nhập đày đủ thông tin để thêm sản phẩm vào danh sách</p>
                           </div>
                           <div className="card-body">
-                              <ProductForm/>
+                              <ProductForm onAdd={handleAdd}/>
                           </div>
                       </div>
                   </div>
                   <div className="col-7">
-                      <div className="card">
+                      <div className="card h-100">
                           <div className="card-header">
                               <h2>Danh sách sản phẩm</h2>
                               <p>Danh sách sản phẩm mẫu được hiển thị từ dữ liệu hệ thống</p>
