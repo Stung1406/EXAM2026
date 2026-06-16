@@ -9,9 +9,8 @@ function App() {
   const [products,setProducts] = useState(data.Product)
   
   const handleAdd = (newProduct) => {
-    setProducts(...products,newProduct);
+    setProducts([newProduct,...products]);
   }
-
 
   return (
     <>
