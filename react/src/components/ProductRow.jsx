@@ -6,7 +6,7 @@ function ProductRow({key,product,count}) {
         <td>{count}</td>
         <td>{product.name}</td>
         <td>{product.type}</td>
-        <td className="text-nowrap">{product.cost}</td>
+        <td className="text-nowrap">{Number(product.cost).toLocaleString('vi-VN')} đ</td>
         <td>
             <span className= {product.state==="Còn hàng" ? "badge bg-success p-2" : "badge bg-danger p-2"}>
               {product.state}

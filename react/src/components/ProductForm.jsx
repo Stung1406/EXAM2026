@@ -42,7 +42,6 @@ function ProductForm({onAdd}) {
     };
 
     onAdd(newProduct);
-    setForm(initialForm);
     setErrors({});
   }
 
@@ -60,7 +59,7 @@ function ProductForm({onAdd}) {
           id="name"
           name="name"
           type="text"
-          className="form-control"
+          className={`form-control ${errors.name || (errors.general && !form.name) ? 'is-invalid' : ''}`}
           placeholder="Nhập tên sản phẩm"
           value={form.name}
           onChange={handleChange}
@@ -73,7 +72,7 @@ function ProductForm({onAdd}) {
         <select
           id="type"
           name="type"
-          className="form-select"
+          className={`form-select ${errors.general && !form.type ? 'is-invalid' : ''}`}
           value={form.type}
           onChange={handleChange}
         >
@@ -93,7 +92,7 @@ function ProductForm({onAdd}) {
           name="cost"
           type="text"
           placeholder="Nhap thong tin gia ca"
-          className="form-control"
+          className={`form-control ${errors.cost || (errors.general && !form.cost) ? 'is-invalid' : ''}`}
           value={form.cost}
           onChange={handleChange}
         />
@@ -114,9 +113,9 @@ function ProductForm({onAdd}) {
         </select>
       </div>
 
-      <div className="mt-3 d-flex">
-        <button className="btn btn-primary px-5" type="submit">Thêm sản phẩm</button>
-        <button className="btn btn-danger ms-3 me-0" type="button" onClick={handleReset}>Làm mới form</button>
+      <div className="mt-3 d-flex gap-2">
+        <button className="btn btn-primary" style={{flex: 2}} type="submit">Thêm sản phẩm</button>
+        <button className="btn btn-danger" style={{flex: 1}} type="button" onClick={handleReset}>Làm mới form</button>
       </div>
     </form>
   );
