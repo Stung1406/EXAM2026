@@ -7,7 +7,7 @@ const initialForm = {
   state: 'Còn hàng',
 };
 
-function ProductForm({ onAdd }) {
+function ProductForm({onAdd}) {
   const [form, setForm] = useState(initialForm);
   const [errors, setErrors] = useState({});
 
@@ -29,7 +29,7 @@ function ProductForm({ onAdd }) {
   function handleChange(e) {
     const {name,value} = e.target;
     setForm(prev => ({ ...prev, [name]: value }));
-    if (errors[name]) setErrors(prev => ({ ...prev, [name]: '' }));
+    if (errors[name]) setErrors(prev => ({ ...prev, [name]:''}));
   }
 
   function handleSubmit(e) {
@@ -92,6 +92,7 @@ function ProductForm({ onAdd }) {
           id="cost"
           name="cost"
           type="text"
+          placeholder="Nhap thong tin gia ca"
           className="form-control"
           value={form.cost}
           onChange={handleChange}
