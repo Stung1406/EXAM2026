@@ -30,4 +30,4 @@ function renderTable(products) {
 }
 
 // Khởi chạy khi trang đã load xong
-renderTable(data.Product);
+renderTable(data.products);

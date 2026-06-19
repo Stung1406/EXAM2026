@@ -3,6 +3,7 @@ import ProductRow from "./ProductRow.jsx"
 function ProductTable({products}) {
   let count = 1;  
   return (
+    <div className="table-responsive">
     <table className="table table-striped align-middle table-sm">
         <thead>
             <tr className="text-nowrap">
@@ -26,6 +27,7 @@ function ProductTable({products}) {
               }
         </tbody>
     </table>
+    </div>
   )
 }
 

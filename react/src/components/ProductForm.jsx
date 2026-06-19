@@ -13,7 +13,7 @@ function ProductForm({onAdd}) {
 
   function validateForm() {
     const newErrors = {};
-    if (!form.name || !form.type || !form.cost) {
+    if (!form.name.trim() || !form.type.trim() || !form.cost.trim()) {
       newErrors.general = 'Các trường thông tin không được bỏ trống!';
     }
     if (form.name && form.name.length > 50) {

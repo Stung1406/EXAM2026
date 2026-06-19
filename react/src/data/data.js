@@ -1,5 +1,5 @@
 export default {
-    Product : [
+    products : [
         {
             "id" : 1,
             "name": "Điện thoại iphone 15",
