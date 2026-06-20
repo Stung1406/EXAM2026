@@ -8,8 +8,8 @@ const initialForm = {
 };
 
 function ProductForm({onAdd}) {
-  const [form, setForm] = useState(initialForm);
-  const [errors, setErrors] = useState({});
+  const [form,setForm] = useState(initialForm);
+  const [errors,setErrors] = useState({});
 
   function validateForm() {
     const newErrors = {};
@@ -35,21 +35,17 @@ function ProductForm({onAdd}) {
   function handleSubmit(e) {
     e.preventDefault();
     if (!validateForm()) return;
-
     const newProduct = {
       id: Date.now(),
       ...form,
     };
-
     onAdd(newProduct);
     setErrors({});
   }
-
   function handleReset() {
     setForm(initialForm);
     setErrors({});
   }
-
   return (
     <form onSubmit={handleSubmit}>
       {errors.general && <div className="text-danger mb-2">{errors.general}</div>}
@@ -59,7 +55,7 @@ function ProductForm({onAdd}) {
           id="name"
           name="name"
           type="text"
-          className={`form-control ${errors.name || (errors.general && !form.name) ? 'is-invalid' : ''}`}
+          c
           placeholder="Nhập tên sản phẩm"
           value={form.name}
           onChange={handleChange}

@@ -1,6 +1,4 @@
-function ProductRow({key,product,count}) {
-  // sua item thanh row
-
+function ProductRow({product,count}) {
   return (
     <tr>
         <td>{count}</td>

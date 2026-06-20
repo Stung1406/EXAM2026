@@ -14,7 +14,7 @@ function App() {
   }
 
   return (
-    <div className="d-flex flex-column w-100">
+      <>
           <Header/>
           <main className="container-fluid bg-light text-dark p-3">
               <div className="row justify-content-center">
@@ -42,7 +42,7 @@ function App() {
                   </div>
               </div>
           </main>
-    </div>
+      </>
   )
 }
 

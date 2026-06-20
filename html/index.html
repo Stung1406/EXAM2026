@@ -7,16 +7,16 @@
     <link rel="stylesheet" href="./css/bootstrap.min.css" />
   </head>
   <body class="py-5">
-    <header class="container bg-primary text-white p-3">
+    <header class="container-fluid p-3 bg-primary text-white">
       <h1 class="ms-0">Quản lý danh sách sản phẩm</h1>
       <p class="ms-0 mb-0">
         Giao diện nhập liệu và hiển thị danh sách sản phẩm một cách trực quan rõ
         ràng
       </p>
     </header>
-    <main class="container bg-light text-dark p-3">
-      <div class="row">
-        <div class="col-5">
+    <main class="container-fluid bg-light text-dark p-3">
+      <div class="row justify-content-center">
+        <div class="col-12 col-md-5 mb-3 mb-md-0">
           <div class="card h-100">
             <div class="card-header">
               <h2>Thêm sản phẩm mới</h2>
@@ -83,28 +83,104 @@
             </div>
           </div>
         </div>
-        <div class="col-7">
+        <div class="col-12 col-md-7">
           <div class="card h-100">
             <div class="card-header">
               <h2>Danh sách sản phẩm</h2>
               <p>Danh sách sản phẩm mẫu được hiển thị từ dữ liệu hệ thống</p>
             </div>
             <div class="card-body">
-              <table class="table table-striped align-middle table-sm">
-                <thead>
-                  <tr class="text-nowrap">
-                    <th>STT</th>
-                    <th>Tên sản phẩm</th>
-                    <th>Danh mục</th>
-                    <th>Giá</th>
-                    <th>Trạng thái</th>
-                    <th>Hành động</th>
-                  </tr>
-                </thead>
-                <tbody id="product-tbody">
-                  <!-- Các hàng được render bởi js/app.js -->
-                </tbody>
-              </table>
+              <div class="table-responsive">
+                <table class="table table-striped align-middle table-sm">
+                  <thead>
+                    <tr class="text-nowrap">
+                      <th>STT</th>
+                      <th>Tên sản phẩm</th>
+                      <th>Danh mục</th>
+                      <th>Giá</th>
+                      <th>Trạng thái</th>
+                      <th>Hành động</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>1</td>
+                      <td>Điện thoại iphone 15</td>
+                      <td>Điện thoại</td>
+                      <td class="text-nowrap">24.990.000 đ</td>
+                      <td>
+                        <span class="badge bg-success p-2">Còn hàng</span>
+                      </td>
+                      <td>
+                        <div class="d-flex gap-2">
+                          <button class="btn btn-primary">Sửa</button
+                          ><button class="btn btn-danger">Xóa</button>
+                        </div>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>2</td>
+                      <td>Máy tính bảng Samsung Galaxy Tab 59</td>
+                      <td>Máy tính bảng</td>
+                      <td class="text-nowrap">18.500.000 đ</td>
+                      <td>
+                        <span class="badge bg-success p-2">Còn hàng</span>
+                      </td>
+                      <td>
+                        <div class="d-flex gap-2">
+                          <button class="btn btn-primary">Sửa</button
+                          ><button class="btn btn-danger">Xóa</button>
+                        </div>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>3</td>
+                      <td>Chuột Logitech MX Master 35</td>
+                      <td>Phụ kiện</td>
+                      <td class="text-nowrap">2.490.000 đ</td>
+                      <td>
+                        <span class="badge bg-danger p-2">Hết hàng</span>
+                      </td>
+                      <td>
+                        <div class="d-flex gap-2">
+                          <button class="btn btn-primary">Sửa</button
+                          ><button class="btn btn-danger">Xóa</button>
+                        </div>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>4</td>
+                      <td>Máy tính xách tay MacBook Air M3</td>
+                      <td>Laptop</td>
+                      <td class="text-nowrap">31.990.000 đ</td>
+                      <td>
+                        <span class="badge bg-success p-2">Còn hàng</span>
+                      </td>
+                      <td>
+                        <div class="d-flex gap-2">
+                          <button class="btn btn-primary">Sửa</button
+                          ><button class="btn btn-danger">Xóa</button>
+                        </div>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>5</td>
+                      <td>Tai nghe Sony WH-1000XMS</td>
+                      <td>Tai nghe</td>
+                      <td class="text-nowrap">7.990.000 đ</td>
+                      <td>
+                        <span class="badge bg-success p-2">Còn hàng</span>
+                      </td>
+                      <td>
+                        <div class="d-flex gap-2">
+                          <button class="btn btn-primary">Sửa</button
+                          ><button class="btn btn-danger">Xóa</button>
+                        </div>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
             </div>
           </div>
         </div>
